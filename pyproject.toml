@@ -1,7 +1,7 @@
 [project]
 name = "validador-tiss"
 version = "0.1.0"
-description = "Add your description here"
+description = "Projeto de validação de arquivos TISS"
 readme = "README.md"
 authors = [
     { name = "David Luis", email = "tecnicoroot@gmail.com" }
@@ -24,3 +24,27 @@ dev = [
     "pytest-cov>=7.1.0",
     "ruff>=0.16.5",
 ]
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "F",
+    "I",
+    "B",
+    "UP",
+    "SIM",
+]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
