@@ -7,10 +7,12 @@ authors = [
     { name = "David Luis", email = "tecnicoroot@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "flet>=0.86.5",
+]
 
 [project.scripts]
-validador-tiss = "validador_tiss:main"
+validador-tiss = "validador_tiss.main:main"
 
 [build-system]
 requires = ["uv_build>=0.12.7,<0.13.0"]
