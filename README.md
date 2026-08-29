@@ -207,3 +207,5 @@ Agora, quando fizer:
 git commit
 ```
 o pre-commit poderá verificar o código antes de permitir o commit.
+
+##### Após algumas conversas e validações de arquivos enviados
